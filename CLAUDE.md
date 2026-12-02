@@ -12,9 +12,9 @@ Live at https://cupi.toastymedia.co (Vercel project `cupi`, owned by Toasty Medi
 ## Making a change
 1. Edit files directly (e.g. `pages/22-core-colour.html`). To add or reorder pages, update `pages.json` too.
 2. Preview locally: `npx serve .` and open the printed URL.
-3. Commit and push to `main`. The GitHub Action "Deploy to Vercel" (Vercel CLI) publishes it in ~30–60 seconds. Check https://cupi.toastymedia.co.
+3. Commit and push to `main`. Vercel deploys automatically in ~30 seconds. Check https://cupi.toastymedia.co.
 
 ## Notes
 - Comments: the viewer has a Comment button, but there is no comments backend on this host, so it shows "Comments couldn't load". Ignore it, or remove the comment UI from `viewer.js`.
-- No password: anyone with the link can view. The repo is private.
+- No password: anyone with the link can view. The repo is public.
 - Don't push secrets here.
