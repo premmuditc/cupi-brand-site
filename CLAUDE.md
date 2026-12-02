@@ -1,20 +1,10 @@
-# CUPI Brand Guidelines site
+# CUPI Brand Guidelines site (generated repo)
 
-Live at https://cupi.toastymedia.co (Vercel project `cupi`, owned by Toasty Media / Prem).
+This repo is **generated** from Goutham's CUPI brand project. It's published with `npm run site:publish` there. Each publish replaces every file here except `.git`, so:
 
-## How it works
-- Plain static site. No build step, no framework. What's in this repo is exactly what's served.
-- `index.html` + `viewer.js` + `viewer.css` = the book viewer. It reads `pages.json` and shows each file in `pages/` (1920×1080 HTML pages) in order.
-- `system/` = shared tokens, page CSS, fonts, textures, font options.
-- `CUPI-Brand-Guidelines-v0.9.pdf` = the download. Replace it when the PDF changes (keep the filename or update the link in `index.html`).
-- `vercel.json` adds `X-Robots-Tag: noindex, nofollow`. Keep it.
+- **Don't edit pages, the viewer, the middleware or the API here.** Make the change in the CUPI brand project (pages in `pages/`, viewer in `site/src/`, hosting files in `site/vercel/`), rebuild, and publish.
+- If you're asked to change something while working in this repo, tell the person to do it in the CUPI brand project instead.
 
-## Making a change
-1. Edit files directly (e.g. `pages/22-core-colour.html`). To add or reorder pages, update `pages.json` too.
-2. Preview locally: `npx serve .` and open the printed URL.
-3. Commit and push to `main`. Vercel deploys automatically in ~30 seconds. Check https://cupi.toastymedia.co.
+How it works, the one-time setup (Supabase plus Vercel environment variables) and troubleshooting are all in `README.md`.
 
-## Notes
-- Comments: the viewer has a Comment button, but there is no comments backend on this host, so it shows "Comments couldn't load". Ignore it, or remove the comment UI from `viewer.js`.
-- No password: anyone with the link can view. The repo is public.
-- Don't push secrets here.
+Never commit secrets. `SITE_PASSWORD`, `SUPABASE_URL` and `SUPABASE_SECRET_KEY` live only in Vercel's environment variables.

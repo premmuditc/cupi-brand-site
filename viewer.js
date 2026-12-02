@@ -182,7 +182,7 @@
       const del = el("button", "msg__del", "Delete");
       del.onclick = async () => {
         try {
-          await api(`${API}/${c.id}`, { method: "DELETE", headers: { "x-edit-token": state.tokens[c.id] } });
+          await api(`${API}?id=${encodeURIComponent(c.id)}`, { method: "DELETE", headers: { "x-edit-token": state.tokens[c.id] } });
           state.comments = state.comments.filter((x) => x.id !== c.id && x.parent !== c.id);
           delete state.tokens[c.id]; store.set("tokens", state.tokens);
           if (c.parent) openThread(c.parent); else closePop();
@@ -207,7 +207,7 @@
     resolve.onclick = async () => {
       const by = state.me.name || "";
       try {
-        const { comment } = await api(`${API}/${id}`, { method: "PATCH", body: JSON.stringify({ resolved: !c.resolved, by }) });
+        const { comment } = await api(`${API}?id=${encodeURIComponent(id)}`, { method: "PATCH", body: JSON.stringify({ resolved: !c.resolved, by }) });
         Object.assign(c, comment); openThread(id); renderPanel(); toast(comment.resolved ? "Resolved." : "Reopened.");
       } catch (e) { toast(e.message); }
     };
