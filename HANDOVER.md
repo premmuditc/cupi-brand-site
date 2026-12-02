@@ -57,15 +57,15 @@ If CUPI later needs a password, Vercel's free plan can do it with a small `middl
 
 | Problem | Fix |
 |---|---|
-| Push worked but the site didn't change | Hard refresh. Then check the commit on GitHub: a red ✗ next to it means the Vercel deploy failed, and clicking it shows why. |
-| Vercel shows a red ✗ "blocked" on your commit | Expected and harmless: Vercel's free plan blocks Git deploys from people outside Prem's account. The **Actions** tab workflow "Deploy to Vercel" deploys it anyway. Check that it shows a green ✓. If it's red, re-run it from the Actions tab, or ping Prem. |
+| Push worked but the site didn't change | Hard refresh. Then check the repo's **Actions** tab: the latest "Deploy to Vercel" run should be a green ✓. |
+| The "Deploy to Vercel" action shows a red ✗ | Open it in the repo's **Actions** tab and read the error. Re-run it once. If it says the token is invalid or expired, ping Prem (the `VERCEL_TOKEN` secret needs renewing). |
 | Broke something | `git revert <commit>` and push. Or ask Prem to hit "Promote" on an older deployment in Vercel. |
 | Site down / domain error | Not your side. Ping Prem (DNS is at Namecheap, hosting on Vercel). |
 
 ## 6. Rules
 
-- Push to `main` only for changes you're happy to have live. There's no staging. If you want one, use a branch: Vercel builds a preview URL for every branch and doesn't touch the live site.
-- No passwords or keys in the repo. Don't edit or print the `VERCEL_DEPLOY_HOOK` secret or `.github/workflows/deploy.yml`: that's what publishes your pushes.
+- Push to `main` only for changes you're happy to have live. There's no staging. If you want one, use a branch: only `main` deploys, so other branches never touch the live site.
+- No passwords or keys in the repo. Don't edit `.github/workflows/deploy.yml` or touch the repo secrets (`VERCEL_TOKEN`, `VERCEL_ORG_ID`, `VERCEL_PROJECT_ID`): that's what publishes your pushes.
 - Keep `vercel.json` (the noindex header).
 
 ## 7. Contacts

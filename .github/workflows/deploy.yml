@@ -1,6 +1,6 @@
 name: Deploy to Vercel
-# The repo is private and Vercel is on the free (Hobby) plan, which blocks Git deploys
-# from commit authors outside Prem's Vercel account. This hook deploys main regardless.
+# Private repo + Vercel free (Hobby) plan: Vercel's own Git deploys get blocked for this repo,
+# so this action uploads the site with the Vercel CLI instead. Runs on every push to main.
 on:
   push:
     branches: [main]
@@ -8,6 +8,17 @@ on:
 jobs:
   deploy:
     runs-on: ubuntu-latest
+    env:
+      VERCEL_ORG_ID: ${{ secrets.VERCEL_ORG_ID }}
+      VERCEL_PROJECT_ID: ${{ secrets.VERCEL_PROJECT_ID }}
     steps:
-      - name: Trigger Vercel deploy hook
-        run: curl -fsS -X POST "${{ secrets.VERCEL_DEPLOY_HOOK }}"
+      - uses: actions/checkout@v4
+      - name: Copy site files (no git metadata)
+        run: |
+          mkdir -p /tmp/site
+          rsync -a --exclude .git --exclude .github ./ /tmp/site/
+          mkdir -p /tmp/site/.vercel
+          printf '{"orgId":"%s","projectId":"%s"}' "$VERCEL_ORG_ID" "$VERCEL_PROJECT_ID" > /tmp/site/.vercel/project.json
+      - name: Deploy to production
+        working-directory: /tmp/site
+        run: npx --yes vercel@latest deploy --prod --yes --token "${{ secrets.VERCEL_TOKEN }}"
