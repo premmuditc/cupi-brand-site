@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <title>CUPI business card · 3.5 × 2 in with 3 mm bleed</title>
+  <link rel="stylesheet" href="../../system/tokens.css">
+  <script src="../../system/options.js"></script>
+  <style>
+    /* Business card, 88.9 × 50.8 mm (3.5 × 2 in) trim, 3 mm bleed on every side (94.9 × 56.8 mm per side).
+       Page 1 = front, page 2 = back. Placeholder person and number. Tokens only. */
+    @page { size: 94.9mm 56.8mm; margin: 0; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { width: 94.9mm; }
+    body { font-family: var(--font-body); color: var(--ink); -webkit-font-smoothing: antialiased; }
+    .side { position: relative; width: 94.9mm; height: 56.8mm; overflow: hidden; break-after: page; }
+    .trim { position: absolute; left: 3mm; top: 3mm; width: 88.9mm; height: 50.8mm; }
+    .front { background: var(--cupi-white); }
+    .front .trim { padding: 6mm; display: flex; flex-direction: column; justify-content: space-between; }
+    .front .logo { height: 8mm; width: auto; align-self: flex-start; }
+    .who b { display: block; font-family: var(--font-display); font-weight: var(--weight-bold); font-size: 11pt; line-height: 1.15; color: var(--accent); }
+    .who span { display: block; font-size: 7.5pt; color: var(--ink-muted); margin-top: 0.6mm; }
+    .contact { font-size: 7.5pt; line-height: 1.5; }
+    .back { background: var(--cupi-blue); }
+    .back .trim { display: grid; place-items: center; }
+    .back .logo { height: 10mm; width: auto; }
+  </style>
+</head>
+<body>
+  <div class="side front">
+    <div class="trim">
+      <img class="logo" src="../../assets/logo/svg/cupi-logo-horizontal-fullcolour.svg" alt="CUPI">
+      <div>
+        <p class="who"><b>Riya Sharma</b><span>Head of Sales</span></p>
+        <p class="contact">+91 98765 43210<br>riya@getcupi.com<br>getcupi.com</p>
+      </div>
+    </div>
+  </div>
+  <div class="side back">
+    <div class="trim">
+      <img class="logo" src="../../assets/logo/svg/cupi-logo-horizontal-reversed.svg" alt="CUPI">
+    </div>
+  </div>
+</body>
+</html>

@@ -1,0 +1,318 @@
+{
+ "version": "v0.9",
+ "pdf": "CUPI-Brand-Guidelines-v0.9.pdf",
+ "pages": [
+  {
+   "num": "00",
+   "slug": "00-cover",
+   "title": "Cover",
+   "group": "Opening"
+  },
+  {
+   "num": "01",
+   "slug": "01-introduction",
+   "title": "About this guide",
+   "group": "Opening"
+  },
+  {
+   "num": "02",
+   "slug": "02-contents",
+   "title": "Contents",
+   "group": "Opening"
+  },
+  {
+   "num": "03",
+   "slug": "03-brand-opener",
+   "title": "Section opener",
+   "group": "01 Brand"
+  },
+  {
+   "num": "04",
+   "slug": "04-cupi-at-a-glance",
+   "title": "CUPI at a glance",
+   "group": "01 Brand"
+  },
+  {
+   "num": "05",
+   "slug": "05-voice-at-a-glance",
+   "title": "Voice at a glance",
+   "group": "01 Brand"
+  },
+  {
+   "num": "06",
+   "slug": "06-logo-opener",
+   "title": "Section opener",
+   "group": "02 Logo"
+  },
+  {
+   "num": "07",
+   "slug": "07-primary-logo",
+   "title": "Primary logo",
+   "group": "02 Logo"
+  },
+  {
+   "num": "08",
+   "slug": "08-wordmark",
+   "title": "Wordmark",
+   "group": "02 Logo"
+  },
+  {
+   "num": "09",
+   "slug": "09-icon",
+   "title": "Icon",
+   "group": "02 Logo"
+  },
+  {
+   "num": "10",
+   "slug": "10-stacked-lockup",
+   "title": "Stacked logo",
+   "group": "02 Logo"
+  },
+  {
+   "num": "11",
+   "slug": "11-tagline-lockup",
+   "title": "Tagline lockup",
+   "group": "02 Logo"
+  },
+  {
+   "num": "12",
+   "slug": "12-construction",
+   "title": "Construction",
+   "group": "02 Logo"
+  },
+  {
+   "num": "13",
+   "slug": "13-icon-construction",
+   "title": "Icon construction",
+   "group": "02 Logo"
+  },
+  {
+   "num": "14",
+   "slug": "14-coin-construction",
+   "title": "Coin construction",
+   "group": "02 Logo"
+  },
+  {
+   "num": "15",
+   "slug": "15-clear-space",
+   "title": "Clear space",
+   "group": "02 Logo"
+  },
+  {
+   "num": "16",
+   "slug": "16-minimum-size",
+   "title": "Minimum size",
+   "group": "02 Logo"
+  },
+  {
+   "num": "17",
+   "slug": "17-colour-variants",
+   "title": "Colour variants",
+   "group": "02 Logo"
+  },
+  {
+   "num": "18",
+   "slug": "18-logo-on-backgrounds",
+   "title": "Logo on backgrounds",
+   "group": "02 Logo"
+  },
+  {
+   "num": "19",
+   "slug": "19-co-branding",
+   "title": "Co-branding",
+   "group": "02 Logo"
+  },
+  {
+   "num": "20",
+   "slug": "20-incorrect-usage",
+   "title": "Incorrect usage",
+   "group": "02 Logo"
+  },
+  {
+   "num": "21",
+   "slug": "21-colour-opener",
+   "title": "Section opener",
+   "group": "03 Colour"
+  },
+  {
+   "num": "22",
+   "slug": "22-core-colour",
+   "title": "CUPI Blue",
+   "group": "03 Colour"
+  },
+  {
+   "num": "23",
+   "slug": "23-supporting-colours",
+   "title": "Supporting colours",
+   "group": "03 Colour"
+  },
+  {
+   "num": "24",
+   "slug": "24-tints-and-neutrals",
+   "title": "Tints and neutrals",
+   "group": "03 Colour"
+  },
+  {
+   "num": "25",
+   "slug": "25-proportions",
+   "title": "Proportions",
+   "group": "03 Colour"
+  },
+  {
+   "num": "26",
+   "slug": "26-pairs-and-contrast",
+   "title": "Pairs and contrast",
+   "group": "03 Colour"
+  },
+  {
+   "num": "27",
+   "slug": "27-typography-opener",
+   "title": "Section opener",
+   "group": "04 Typography"
+  },
+  {
+   "num": "28",
+   "slug": "28-font-options",
+   "title": "Font options",
+   "group": "04 Typography"
+  },
+  {
+   "num": "29",
+   "slug": "29-primary-typeface",
+   "title": "Primary typeface",
+   "group": "04 Typography"
+  },
+  {
+   "num": "30",
+   "slug": "30-secondary-typeface",
+   "title": "Secondary typeface",
+   "group": "04 Typography"
+  },
+  {
+   "num": "31",
+   "slug": "31-weights-and-styles",
+   "title": "Weights and styles",
+   "group": "04 Typography"
+  },
+  {
+   "num": "32",
+   "slug": "32-hierarchy",
+   "title": "Hierarchy",
+   "group": "04 Typography"
+  },
+  {
+   "num": "33",
+   "slug": "33-text-in-design",
+   "title": "Text in design",
+   "group": "04 Typography"
+  },
+  {
+   "num": "34",
+   "slug": "34-layout-opener",
+   "title": "Section opener",
+   "group": "05 Layout and spacing"
+  },
+  {
+   "num": "35",
+   "slug": "35-grid-and-margins",
+   "title": "Grid and margins",
+   "group": "05 Layout and spacing"
+  },
+  {
+   "num": "36",
+   "slug": "36-spacing-scale",
+   "title": "Spacing scale",
+   "group": "05 Layout and spacing"
+  },
+  {
+   "num": "37",
+   "slug": "37-safe-zones",
+   "title": "Safe zones",
+   "group": "05 Layout and spacing"
+  },
+  {
+   "num": "38",
+   "slug": "38-graphics-opener",
+   "title": "Section opener",
+   "group": "06 Graphics"
+  },
+  {
+   "num": "39",
+   "slug": "39-graphic-elements",
+   "title": "Graphic elements",
+   "group": "06 Graphics"
+  },
+  {
+   "num": "40",
+   "slug": "40-icons",
+   "title": "Icons",
+   "group": "06 Graphics"
+  },
+  {
+   "num": "41",
+   "slug": "41-ai-made-content",
+   "title": "AI-made content",
+   "group": "06 Graphics"
+  },
+  {
+   "num": "42",
+   "slug": "42-mascot-opener",
+   "title": "Section opener",
+   "group": "07 Mascot"
+  },
+  {
+   "num": "43",
+   "slug": "43-application-opener",
+   "title": "Section opener",
+   "group": "08 Application"
+  },
+  {
+   "num": "44",
+   "slug": "44-letterhead",
+   "title": "Letterhead",
+   "group": "08 Application"
+  },
+  {
+   "num": "45",
+   "slug": "45-business-card",
+   "title": "Business card",
+   "group": "08 Application"
+  },
+  {
+   "num": "46",
+   "slug": "46-email-signature",
+   "title": "Email signature",
+   "group": "08 Application"
+  },
+  {
+   "num": "47",
+   "slug": "47-profile-pictures",
+   "title": "Profile pictures",
+   "group": "08 Application"
+  },
+  {
+   "num": "48",
+   "slug": "48-cover-banners",
+   "title": "Cover banners",
+   "group": "08 Application"
+  },
+  {
+   "num": "49",
+   "slug": "49-dos-and-donts",
+   "title": "Do's and don'ts",
+   "group": "Closing"
+  },
+  {
+   "num": "50",
+   "slug": "50-assets-and-contacts",
+   "title": "Assets and contacts",
+   "group": "Closing"
+  },
+  {
+   "num": "51",
+   "slug": "51-thank-you",
+   "title": "Thank you",
+   "group": "Closing"
+  }
+ ]
+}

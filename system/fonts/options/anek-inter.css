@@ -1,0 +1,11 @@
+/* Font option 1: Anek Latin + Inter. Loaded by ?font=anek-inter. Overrides only font, name and tracking tokens. */
+@import url("../faces.css");
+:root {
+  --font-display: "Anek Latin", system-ui, sans-serif;
+  --font-body: "Inter", system-ui, sans-serif;
+  --font-option: "Option 1";
+  --pf-name: "Anek Latin"; --pf-line: "Sturdy and compact, with a ₹ designed in. Made in India."; --pf-by: "Ek Type · design by Yesha Goshar";
+  --sf-name: "Inter"; --sf-line: "Neutral and very clear on screens. CUPI's app and website already use it."; --sf-by: "Rasmus Andersson";
+  --track-title: -0.015em; --track-cover: -0.02em; --track-numeral: -0.035em; --track-ghost: -0.02em;
+}
+html, body { font-family: var(--font-body); }

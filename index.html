@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>CUPI Brand Guidelines</title>
+  <link rel="icon" href="assets/logo/favicon/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="system/tokens.css">
+  <link rel="stylesheet" href="viewer.css">
+</head>
+<body>
+  <header class="bar">
+    <button class="bar__menu" id="menuBtn" aria-label="Contents" aria-expanded="false">Contents</button>
+    <a class="bar__brand" href="#page-00"><img src="assets/logo/svg/cupi-logo-horizontal-fullcolour.svg" alt="CUPI"><span>Brand Guidelines</span><small id="version"></small></a>
+    <div class="bar__fonts" role="group" aria-label="Font option">
+      <span>Fonts</span>
+      <div class="seg" id="fontSeg"></div>
+    </div>
+    <div class="bar__actions">
+      <a class="btn btn--ghost" id="pdfLink" href="CUPI-Brand-Guidelines.pdf" download>PDF</a>
+      <button class="btn" id="modeBtn" aria-pressed="false" title="Comment mode (C)">Comment</button>
+      <button class="btn btn--ghost" id="panelBtn" aria-expanded="false" aria-label="Comments"><span class="lbl">Comments </span><b id="openCount">0</b></button>
+    </div>
+  </header>
+
+  <nav class="toc" id="toc" aria-label="Contents"></nav>
+  <main class="pages" id="pages"></main>
+
+  <aside class="panel" id="panel" aria-label="Comments" hidden>
+    <div class="panel__head">
+      <h2>Comments</h2>
+      <button class="icon-btn" id="panelClose" aria-label="Close comments">×</button>
+    </div>
+    <div class="seg seg--full" id="filterSeg">
+      <button data-v="open" aria-pressed="true">Open</button><button data-v="resolved" aria-pressed="false">Resolved</button><button data-v="all" aria-pressed="false">All</button>
+    </div>
+    <p class="panel__me" id="meLine"></p>
+    <ol class="threads" id="threads"></ol>
+  </aside>
+
+  <div class="hint" id="modeHint" hidden>Click anywhere on a page to leave a comment. Press Esc to stop.</div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="viewer.js"></script>
+</body>
+</html>

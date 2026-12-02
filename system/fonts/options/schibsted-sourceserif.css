@@ -1,0 +1,11 @@
+/* Font option 3: Schibsted Grotesk + Source Serif 4. Loaded by ?font=schibsted-sourceserif. Overrides only font, name and tracking tokens. */
+@import url("../faces.css");
+:root {
+  --font-display: "Schibsted Grotesk", system-ui, sans-serif;
+  --font-body: "Source Serif 4", system-ui, sans-serif;
+  --font-option: "Option 3";
+  --pf-name: "Schibsted Grotesk"; --pf-line: "Confident and slightly editorial. Strong in bold."; --pf-by: "Bakken & Bæck for Schibsted · Henrik Kongsvoll";
+  --sf-name: "Source Serif 4"; --sf-line: "A warm serif that stays easy to read in longer text."; --sf-by: "Adobe · design by Frank Grießhammer";
+  --track-title: -0.035em; --track-cover: -0.045em; --track-numeral: -0.06em; --track-ghost: -0.04em;
+}
+html, body { font-family: var(--font-body); }

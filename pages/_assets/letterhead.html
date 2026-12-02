@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="en-IN">
+<head>
+  <meta charset="utf-8">
+  <title>CUPI letterhead · A4</title>
+  <link rel="stylesheet" href="../../system/tokens.css">
+  <script src="../../system/options.js"></script>
+  <style>
+    /* A4 letterhead. Placeholder content only (made-up names and address). Tokens only. */
+    @page { size: 210mm 297mm; margin: 0; }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    html, body { width: 210mm; background: var(--cupi-white); }
+    body { font-family: var(--font-body); color: var(--ink); -webkit-font-smoothing: antialiased; }
+    .sheet { position: relative; width: 210mm; height: 297mm; overflow: hidden; padding: 18mm 20mm 0; }
+    .logo { display: block; height: 12mm; width: auto; }
+    .letter { margin-top: 22mm; font-size: 10pt; line-height: 1.55; display: flex; flex-direction: column; gap: 5mm; max-width: 150mm; }
+    .muted { color: var(--ink-muted); }
+    .to b, .sign b { font-weight: var(--weight-semibold); }
+    .foot { position: absolute; left: 0; right: 0; bottom: 0; height: 16mm; background: var(--cupi-blue); color: var(--cupi-white);
+            display: flex; align-items: center; justify-content: space-between; padding: 0 20mm; font-size: 8pt; }
+  </style>
+</head>
+<body>
+  <div class="sheet">
+    <img class="logo" src="../../assets/logo/svg/cupi-logo-horizontal-fullcolour.svg" alt="CUPI">
+    <div class="letter">
+      <p class="muted">2 December 2026</p>
+      <p class="to"><b>Arjun Mehta</b><br>Finance Lead<br>Placeholder Logistics Pvt Ltd<br>Bengaluru 560001</p>
+      <p>Dear Arjun,</p>
+      <p>Thank you for your time on Tuesday. As promised, I've attached a short note on setting up company UPI for your field team.</p>
+      <p>With CUPI, your staff pay for work expenses through company UPI, and your finance team sees every payment.</p>
+      <p>I'm happy to walk your team through it whenever suits you.</p>
+      <p class="sign">Warm regards,<br><br><b>Riya Sharma</b><br><span class="muted">Head of Sales, CUPI</span></p>
+    </div>
+    <div class="foot">
+      <span>Escrow Stack Private Limited · Placeholder address, Bengaluru 560001</span>
+      <span>getcupi.com · +91 98765 43210</span>
+    </div>
+  </div>
+</body>
+</html>
