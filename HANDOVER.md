@@ -11,7 +11,7 @@
 |---|---|
 | Live site | https://cupi.toastymedia.co |
 | Backup URL (same site) | https://cupi-seven.vercel.app |
-| Code (public repo) | https://github.com/premmuditc/cupi-brand-site |
+| Code (private repo) | https://github.com/premmuditc/cupi-brand-site |
 | Hosting | Vercel project `cupi` on Prem's Vercel account |
 | DNS | Namecheap, toastymedia.co: `A cupi → 76.76.21.21` (don't touch) |
 
@@ -33,7 +33,7 @@
    ```bash
    git add -A && git commit -m "what changed" && git push
    ```
-   Vercel deploys in about 30 seconds. Hard-refresh https://cupi.toastymedia.co to check.
+   The GitHub Action "Deploy to Vercel" publishes it in about 30 to 60 seconds. Hard-refresh https://cupi.toastymedia.co to check.
 
 Quick prompt for your Claude Code:
 > "In this repo, change X on page Y, preview it locally, then commit and push to main."
@@ -47,7 +47,7 @@ To drop in a whole new build from your source project, copy your new `dist/` con
 Your bundle was set up for Cloudflare Pages with a password gate and a comments database. To keep it simple, the same way venwiz and melento were done, **it's hosted as a plain static site on Vercel**. So:
 
 - **No password.** Anyone with the link can view it and download the PDF. Pages carry `noindex`, so search engines skip them, but the link itself is open.
-- **The repo is public.** Anyone can read the files on GitHub.
+- **The repo is private.** Only you and Prem can see it.
 - **No comments backend.** The Comment button shows "Comments couldn't load". Either ignore it, or ask your Claude to remove the comment UI from `viewer.js`. Collect feedback another way (email, WhatsApp, a doc).
 - `functions/`, `schema.sql` and `wrangler.toml` from your bundle are **not** in the repo. They aren't used on Vercel.
 
@@ -58,14 +58,14 @@ If CUPI later needs a password, Vercel's free plan can do it with a small `middl
 | Problem | Fix |
 |---|---|
 | Push worked but the site didn't change | Hard refresh. Then check the commit on GitHub: a red ✗ next to it means the Vercel deploy failed, and clicking it shows why. |
-| Your push isn't deploying at all (no ✓ or ✗ on the commit) | Vercel's free plan can block deploys from people outside Prem's Vercel account. Message Prem: he can redeploy, or add a deploy hook for you (5 minutes). |
+| Vercel shows a red ✗ "blocked" on your commit | Expected and harmless: Vercel's free plan blocks Git deploys from people outside Prem's account. The **Actions** tab workflow "Deploy to Vercel" deploys it anyway. Check that it shows a green ✓. If it's red, re-run it from the Actions tab, or ping Prem. |
 | Broke something | `git revert <commit>` and push. Or ask Prem to hit "Promote" on an older deployment in Vercel. |
 | Site down / domain error | Not your side. Ping Prem (DNS is at Namecheap, hosting on Vercel). |
 
 ## 6. Rules
 
 - Push to `main` only for changes you're happy to have live. There's no staging. If you want one, use a branch: Vercel builds a preview URL for every branch and doesn't touch the live site.
-- No secrets, passwords or client-private docs in the repo. It's public.
+- No passwords or keys in the repo. Don't edit or print the `VERCEL_DEPLOY_HOOK` secret or `.github/workflows/deploy.yml`: that's what publishes your pushes.
 - Keep `vercel.json` (the noindex header).
 
 ## 7. Contacts

@@ -1,0 +1,13 @@
+name: Deploy to Vercel
+# The repo is private and Vercel is on the free (Hobby) plan, which blocks Git deploys
+# from commit authors outside Prem's Vercel account. This hook deploys main regardless.
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+jobs:
+  deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Trigger Vercel deploy hook
+        run: curl -fsS -X POST "${{ secrets.VERCEL_DEPLOY_HOOK }}"
